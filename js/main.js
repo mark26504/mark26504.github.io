@@ -78,11 +78,92 @@ if (sectionLinks.length > 1) {
   window.addEventListener("resize", updateCurrentSection);
 }
 
+function initHeroEntrance() {
+  const portrait = document.querySelector(".hero-portrait");
+  const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+  if (portrait.dataset.heroEntrance !== "boot") {
+    return;
+  }
+
+  if (reducedMotion.matches) {
+    delete portrait.dataset.heroEntrance;
+    return;
+  }
+
+  portrait.dataset.heroEntrance = "waiting";
+  const visibleThreshold = 0.5;
+  let inView = false;
+  let decoded = false;
+  let scheduled = false;
+
+  function readyToPlay() {
+    return portrait.dataset.heroEntrance === "waiting" && decoded && inView && !document.hidden;
+  }
+
+  function stopWaiting() {
+    observer.disconnect();
+    document.removeEventListener("visibilitychange", scheduleEntrance);
+    reducedMotion.removeEventListener("change", skipEntrance);
+  }
+
+  function skipEntrance() {
+    stopWaiting();
+    delete portrait.dataset.heroEntrance;
+  }
+
+  function scheduleEntrance() {
+    if (scheduled || !readyToPlay()) {
+      return;
+    }
+
+    scheduled = true;
+    // Give the clipped initial state a paint before starting the keyframes.
+    requestAnimationFrame(() => requestAnimationFrame(() => {
+      scheduled = false;
+      if (!readyToPlay()) {
+        return;
+      }
+
+      stopWaiting();
+      const lastBadge = portrait.querySelector(".hero-badge:last-child");
+      function finishEntrance(event) {
+        if (event.animationName !== "hero-enter") {
+          return;
+        }
+        lastBadge.removeEventListener("animationend", finishEntrance);
+        lastBadge.removeEventListener("animationcancel", finishEntrance);
+        delete portrait.dataset.heroEntrance;
+      }
+
+      lastBadge.addEventListener("animationend", finishEntrance);
+      lastBadge.addEventListener("animationcancel", finishEntrance);
+      portrait.dataset.heroEntrance = "playing";
+    }));
+  }
+
+  const observer = new IntersectionObserver(([entry]) => {
+    inView = entry.intersectionRatio >= visibleThreshold;
+    scheduleEntrance();
+  }, { threshold: visibleThreshold });
+
+  observer.observe(portrait);
+  document.addEventListener("visibilitychange", scheduleEntrance);
+  reducedMotion.addEventListener("change", skipEntrance);
+  portrait.querySelector("img").decode().then(() => {
+    decoded = true;
+    scheduleEntrance();
+  }, skipEntrance);
+}
+
+initHeroEntrance();
+
 function initDecorativeMotion() {
   const motionToggle = document.querySelector(".motion-toggle");
   const motionElements = [
     document.querySelector(".architecture-diagram"),
     document.querySelector(".availability"),
+    document.querySelector(".hero-portrait"),
   ];
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
   const visibleElements = new Set();

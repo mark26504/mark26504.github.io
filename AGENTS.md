@@ -2,7 +2,7 @@
 
 ## Project requirements
 
-- Build Mark Sameeh’s personal portfolio for a Back-End .NET Developer and Computer Science graduate (2026).
+- Build Mark Sameeh’s personal portfolio for a Back-End .NET Developer and Information Technology graduate (July 2026).
 - Use semantic HTML5, CSS3, vanilla JavaScript, and SVG. Keep the site buildless and add dependencies only when the site needs them.
 - Write English copy in a left-to-right layout. Use only supplied or verified personal details, projects, certifications, statistics, and GitHub activity.
 - Use document-relative paths for local assets so the site works at the root of a domain and under a GitHub Pages repository path.
@@ -22,7 +22,7 @@
 
 Use Space Grotesk for headings, Inter for body text, and JetBrains Mono for technical elements. The page loads the fonts through Google Fonts and defines system fallbacks in CSS.
 
-Keep the visual style clean and engineering-inspired, with dark navy surfaces, sky blue accents, and a subtle grid. The hero’s conceptual SVG uses staggered particles to illustrate connections from the client to the ASP.NET Core API and from the API to SQL Server and Redis. Keep Docker and CI/CD visually separate as deployment infrastructure. Keep animations minimal and omit heavy 3D effects and a personal photo in the hero.
+Keep the visual style clean and engineering-inspired, with dark navy surfaces, sky blue accents, and a subtle grid. Use the approved transparent portrait at `assets/images/profile/mark-profile.png` at its natural aspect ratio. Keep the source image unchanged. The hero uses two rings and six floating badges in three pairs, drawn from the existing assets, including the generic cache symbol for Redis.
 
 ## Global container
 
@@ -57,10 +57,12 @@ Keep a `.gitkeep` in each empty asset directory so Git tracks it. Remove it when
 - Put enabled section links in page order and give each a matching section ID. Active navigation follows those links as their sections reach the sticky header.
 - Give meaningful images and diagrams accessible text. Keep text readable at narrow widths and when zoomed. Use text or another cue alongside color for status and meaning.
 - Use `prefers-reduced-motion` when adding motion. Keep the base experience static and functional, and opt into nonessential animation when the visitor allows it.
-- Keep particle paths aligned with the SVG runtime connectors. The motion control pauses the particles, API glow, and availability pulse together. Pause each effect when its element leaves the viewport, and pause all continuous effects while the document is hidden or reduced motion is enabled.
+- Start one hero entrance per page load after the portrait decodes and its stage is in view. Reveal the rings at 0–500 ms, slide the portrait up from the existing Hero divider at 300–1800 ms, and stagger the badges from 700–2100 ms. The portrait stays still after the entrance. Reduced motion and the no-JavaScript fallback keep the composition visible.
+- Keep particle paths aligned with the SVG runtime connectors. The motion control pauses the particles, API glow, availability pulse, and post-entrance badge float together. Pause each effect when its element leaves the viewport, and pause all continuous effects while the document is hidden or reduced motion is enabled.
 - Keep the Core Technologies grid at two columns on narrow screens, four from `48rem`, and eight from `80rem`. Keep the SVGs local and cite each source and license in [Credits & Licenses](credits.html). Use licensed category symbols where brand artwork lacks verified permission. Preserve the full accessible names for shortened labels.
 - Use a generic cache symbol and the plain Redis label in Core Technologies. Keep the Redis artwork, attribution, and trademark notice on the credits page. Keep the temporary Credits & Licenses link below Core Technologies until Phase 10. Add a small Credits & Licenses link to the footer in that phase and remove the temporary link.
-- Keep About at `#about` below Core Technologies. Use a stacked layout below `64rem` and place the highlights to the right at wider widths. Keep the 36-endpoint figure scoped to the Library Management API.
+- Keep About at `#about` below Core Technologies. Top-align the biography and original Conceptual Backend Stack side by side from `64rem`. Keep the original SVG, deployment labels, motion timing, and pause/resume button together. Place full-width education and the other personal details in one panel below the divider, alongside the existing highlights from `64rem`. Use four highlight cards in one row from `80rem`. Keep the 36-endpoint figure scoped to the Library Management API.
+- Use the official education details. Bachelor's Degree in Computers and Information Technology, specialization in Information Technology, Faculty of Computers and Information Technology at The Egyptian E-Learning University (EELU), graduated July 2026.
 - Keep Selected Work at `#projects` below About. Use native horizontal scrolling and scroll snapping, with one complete card on mobile, two from `48rem`, and three from `64rem`. Previous and next move by one card. Keep pagination in sync with the reachable positions. Leave the track usable without JavaScript and respect reduced motion.
 - Keep Technical Skills at `#skills` after Selected Work. Group verified skills into Backend Development, Databases & Caching, Architecture & Patterns, Security & Authentication, DevOps & Deployment, and Development Tools. Use inline category icons and informational technology tags with a divider below each category heading. Use one column by default and two from `48rem`. Let each row size to its content.
 - Store project covers in `assets/images/projects/` as local 4:3 artwork with descriptive alt text and intrinsic dimensions. Verify claims and clearance for any embedded marks before publishing artwork. Use approved screenshots in case studies.
@@ -89,6 +91,7 @@ Keep a `.gitkeep` in each empty asset directory so Git tracks it. Remove it when
 5. About Me — complete
 6. Featured Projects — Carousel and all four case study pages complete through Phase 6.5.
 7. Technical Skills — complete
+   - Phase 7.1 Hero and About Me enhancement — complete
 8. Contact Section — next
 9. Education and Certifications
 10. Footer

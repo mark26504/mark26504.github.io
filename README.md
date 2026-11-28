@@ -2,7 +2,7 @@
 
 Personal portfolio website showcasing my .NET backend development skills and projects.
 
-Mark Sameeh is a Back-End .NET Developer and a Computer Science graduate (2026).
+Mark Sameeh is a Back-End .NET Developer and Information Technology graduate (July 2026).
 
 - [GitHub](https://github.com/mark26504)
 - [LinkedIn](https://www.linkedin.com/in/marksameeh)
@@ -13,15 +13,17 @@ Open `index.html` for the portfolio, a page under `projects/` for a case study, 
 
 ## Project status
 
-Phases 1 through 7 are complete, including the project carousel, all four case study pages, and Technical Skills. The sticky navbar links to Home, About, Projects, and Skills, with a GitHub shortcut and an accessible mobile menu. Contact and the CV controls are marked as coming soon. Phase 8 is the Contact section.
+Phases 1 through 7 and the Phase 7.1 Hero and About Me enhancement are complete. The sticky navbar links to Home, About, Projects, and Skills, with a GitHub shortcut and an accessible mobile menu. Contact and the CV controls are marked as coming soon. Phase 8 is the Contact section.
 
-Blue particles illustrate the runtime connections. The diagram keeps Docker and CI/CD separate under deployment. The button next to the diagram pauses or resumes decorative motion, including the availability pulse. Animations also pause offscreen and in hidden tabs, and the diagram stays readable with reduced motion or JavaScript disabled.
+The hero uses the approved, unchanged `assets/images/profile/mark-profile.png` with two cyan rings. C#, SQL Server, and Redis sit on the left, and ASP.NET Core, EF Core, and Docker sit on the right. Once the decoded portrait's stage is in view, the entrance reveals the rings at 0–500 ms, slides the portrait up from the Hero divider at 300–1800 ms, and staggers the badges at 700–2100 ms. The portrait stays still at the divider as the badges float gently. The composition is visible with reduced motion or JavaScript disabled. The hero stacks below `64rem`.
 
 The technology grid uses eight local SVGs. It includes the Devicon C# mark, the .NET and EF Core project logos, GitHub’s Actions navigation icon, and licensed Primer symbols for ASP.NET Core, SQL Server, Redis, and Docker. See [Credits & Licenses](credits.html) for individual sources, licenses, and trademark notices.
 
 The Redis artwork and notice appear on the credits page, linked below the grid. Add a small Credits & Licenses link to the footer in Phase 10 and remove the temporary link.
 
-About Me presents the biography, personal information, and four highlights. The 36 endpoints belong to the Library Management API. The featured project count covers the Library Management API, Eatopia API, E-Commerce API, and Gym Management System.
+About Me places the biography alongside the relocated original Conceptual Backend Stack from `64rem`. The original SVG, runtime particles, deployment illustration, and pause/resume control move together. The continuous effects pause offscreen and in hidden tabs. The diagram stays readable with reduced motion or JavaScript disabled.
+
+Personal details and the four highlights appear below a divider. Education spans the full information panel above Location, Availability, and Work Preference. The panel and highlights sit side by side from `64rem`, and the statistics use four columns from `80rem`. The 36 endpoints belong to the Library Management API. The featured project count covers the Library Management API, Eatopia API, E-Commerce API, and Gym Management System. The education entry records a Bachelor's Degree in Computers and Information Technology, with a specialization in Information Technology, from the Faculty of Computers and Information Technology at The Egyptian E-Learning University (EELU), graduated July 2026.
 
 Selected Work shows those four projects with local 4:3 WebP covers from the supplied promotional artwork. The carousel shows one complete card on mobile, two from `48rem`, and three from `64rem`. It supports arrows, pagination, keyboard navigation, and native horizontal scrolling with scroll snap. The track also works without JavaScript. The cards link to their GitHub repositories, and the Library Management API card also links to its deployed Swagger documentation.
 
