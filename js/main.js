@@ -159,11 +159,12 @@ function initHeroEntrance() {
 initHeroEntrance();
 
 function initDecorativeMotion() {
-  const motionToggle = document.querySelector(".motion-toggle");
+  const motionToggles = document.querySelectorAll(".motion-toggle");
   const motionElements = [
     document.querySelector(".architecture-diagram"),
     document.querySelector(".availability"),
     document.querySelector(".hero-portrait"),
+    document.querySelector(".contact-diagram"),
   ];
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
   const visibleElements = new Set();
@@ -182,10 +183,12 @@ function initDecorativeMotion() {
       label = "Decorative animations off for reduced motion";
     }
 
-    motionToggle.toggleAttribute("data-paused", isPaused || reducedMotion.matches);
-    motionToggle.setAttribute("aria-label", label);
-    motionToggle.setAttribute("aria-disabled", String(reducedMotion.matches));
-    motionToggle.title = label;
+    for (const toggle of motionToggles) {
+      toggle.toggleAttribute("data-paused", isPaused || reducedMotion.matches);
+      toggle.setAttribute("aria-label", label);
+      toggle.setAttribute("aria-disabled", String(reducedMotion.matches));
+      toggle.title = label;
+    }
     syncMotion();
   }
 
@@ -200,18 +203,21 @@ function initDecorativeMotion() {
     syncMotion();
   });
 
-  motionToggle.addEventListener("click", () => {
+  function toggleMotion() {
     if (reducedMotion.matches) {
       return;
     }
     isPaused = !isPaused;
     updateMotionPreference();
-  });
+  }
   reducedMotion.addEventListener("change", updateMotionPreference);
   document.addEventListener("visibilitychange", syncMotion);
 
   updateMotionPreference();
-  motionToggle.hidden = false;
+  for (const toggle of motionToggles) {
+    toggle.hidden = false;
+    toggle.addEventListener("click", toggleMotion);
+  }
   for (const element of motionElements) {
     observer.observe(element);
   }

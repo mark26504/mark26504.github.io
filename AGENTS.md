@@ -58,13 +58,14 @@ Keep a `.gitkeep` in each empty asset directory so Git tracks it. Remove it when
 - Give meaningful images and diagrams accessible text. Keep text readable at narrow widths and when zoomed. Use text or another cue alongside color for status and meaning.
 - Use `prefers-reduced-motion` when adding motion. Keep the base experience static and functional, and opt into nonessential animation when the visitor allows it.
 - Start one hero entrance per page load after the portrait decodes and its stage is in view. Reveal the rings at 0–500 ms, slide the portrait up from the existing Hero divider at 300–1800 ms, and stagger the badges from 700–2100 ms. The portrait stays still after the entrance. Reduced motion and the no-JavaScript fallback keep the composition visible.
-- Keep particle paths aligned with the SVG runtime connectors. The motion control pauses the particles, API glow, availability pulse, and post-entrance badge float together. Pause each effect when its element leaves the viewport, and pause all continuous effects while the document is hidden or reduced motion is enabled.
+- Keep particle paths aligned with their SVG connectors. The About and Contact motion controls share a pause state for the backend particles and glow, availability pulse, badge float, and Contact particles. Pause each effect when its element leaves the viewport, and pause all continuous effects while the document is hidden or reduced motion is enabled.
 - Keep the Core Technologies grid at two columns on narrow screens, four from `48rem`, and eight from `80rem`. Keep the SVGs local and cite each source and license in [Credits & Licenses](credits.html). Use licensed category symbols where brand artwork lacks verified permission. Preserve the full accessible names for shortened labels.
-- Use a generic cache symbol and the plain Redis label in Core Technologies. Keep the Redis artwork, attribution, and trademark notice on the credits page. Keep the temporary Credits & Licenses link below Core Technologies until Phase 10. Add a small Credits & Licenses link to the footer in that phase and remove the temporary link.
+- Use a generic cache symbol and the plain Redis label in Core Technologies. Keep the Redis artwork, attribution, and trademark notice on the credits page. Keep the temporary Credits & Licenses link below Core Technologies until Phase 9. Add a small Credits & Licenses link to the footer in that phase and remove the temporary link.
 - Keep About at `#about` below Core Technologies. Top-align the biography and original Conceptual Backend Stack side by side from `64rem`. Keep the original SVG, deployment labels, motion timing, and pause/resume button together. Place full-width education and the other personal details in one panel below the divider, alongside the existing highlights from `64rem`. Use four highlight cards in one row from `80rem`. Keep the 36-endpoint figure scoped to the Library Management API.
 - Use the official education details. Bachelor's Degree in Computers and Information Technology, specialization in Information Technology, Faculty of Computers and Information Technology at The Egyptian E-Learning University (EELU), graduated July 2026.
 - Keep Selected Work at `#projects` below About. Use native horizontal scrolling and scroll snapping, with one complete card on mobile, two from `48rem`, and three from `64rem`. Previous and next move by one card. Keep pagination in sync with the reachable positions. Leave the track usable without JavaScript and respect reduced motion.
 - Keep Technical Skills at `#skills` after Selected Work. Group verified skills into Backend Development, Databases & Caching, Architecture & Patterns, Security & Authentication, DevOps & Deployment, and Development Tools. Use inline category icons and informational technology tags with a divider below each category heading. Use one column by default and two from `48rem`. Let each row size to its content.
+- Keep Contact at `#contact` after Technical Skills. Use five direct links for Email, Phone, WhatsApp, LinkedIn, and GitHub. Isolate the displayed phone number left-to-right. Place cards before the decorative SVG on narrow screens, and place the intro and illustration alongside the cards from `64rem`. Keep the cards keyboard accessible and the illustration visible with motion off.
 - Store project covers in `assets/images/projects/` as local 4:3 artwork with descriptive alt text and intrinsic dimensions. Verify claims and clearance for any embedded marks before publishing artwork. Use approved screenshots in case studies.
 - The Library Management API cover, title, and Explore Project link open `projects/library-management.html`. The Explore Project actions for Eatopia, E-Commerce, and Gym open `projects/eatopia.html`, `projects/ecommerce.html`, and `projects/gym.html`. Keep repository and Swagger links independently accessible.
 
@@ -92,9 +93,9 @@ Keep a `.gitkeep` in each empty asset directory so Git tracks it. Remove it when
 6. Featured Projects — Carousel and all four case study pages complete through Phase 6.5.
 7. Technical Skills — complete
    - Phase 7.1 Hero and About Me enhancement — complete
-8. Contact Section — next
-9. Education and Certifications
-10. Footer
+8. Contact Section — complete
+9. Footer & CV Integration — next
+10. Education and Certifications
 11. Responsive Design
 12. Accessibility, Performance and SEO
 13. GitHub Pages Deployment

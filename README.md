@@ -13,13 +13,13 @@ Open `index.html` for the portfolio, a page under `projects/` for a case study, 
 
 ## Project status
 
-Phases 1 through 7 and the Phase 7.1 Hero and About Me enhancement are complete. The sticky navbar links to Home, About, Projects, and Skills, with a GitHub shortcut and an accessible mobile menu. Contact and the CV controls are marked as coming soon. Phase 8 is the Contact section.
+Phases 1 through 8 are complete, including the Phase 7.1 Hero and About Me enhancement. The sticky navbar links to Home, About, Projects, Skills, and Contact, with a GitHub shortcut and an accessible mobile menu. Phase 9 is Footer & CV Integration.
 
 The hero uses the approved, unchanged `assets/images/profile/mark-profile.png` with two cyan rings. C#, SQL Server, and Redis sit on the left, and ASP.NET Core, EF Core, and Docker sit on the right. Once the decoded portrait's stage is in view, the entrance reveals the rings at 0–500 ms, slides the portrait up from the Hero divider at 300–1800 ms, and staggers the badges at 700–2100 ms. The portrait stays still at the divider as the badges float gently. The composition is visible with reduced motion or JavaScript disabled. The hero stacks below `64rem`.
 
 The technology grid uses eight local SVGs. It includes the Devicon C# mark, the .NET and EF Core project logos, GitHub’s Actions navigation icon, and licensed Primer symbols for ASP.NET Core, SQL Server, Redis, and Docker. See [Credits & Licenses](credits.html) for individual sources, licenses, and trademark notices.
 
-The Redis artwork and notice appear on the credits page, linked below the grid. Add a small Credits & Licenses link to the footer in Phase 10 and remove the temporary link.
+The Redis artwork and notice appear on the credits page, linked below the grid. Add a small Credits & Licenses link to the footer in Phase 9 and remove the temporary link.
 
 About Me places the biography alongside the relocated original Conceptual Backend Stack from `64rem`. The original SVG, runtime particles, deployment illustration, and pause/resume control move together. The continuous effects pause offscreen and in hidden tabs. The diagram stays readable with reduced motion or JavaScript disabled.
 
@@ -36,6 +36,10 @@ Publication clearance for the third-party marks embedded in the supplied covers 
 ## Technical Skills
 
 [Technical Skills](index.html#skills) follows Selected Work. It groups skills into Backend Development, Databases & Caching, Architecture & Patterns, Security & Authentication, DevOps & Deployment, and Development Tools. Each card uses an inline icon and informational technology tags separated from the heading by a divider. The grid uses one column on mobile and two from `48rem`, with equal card heights within each row. The Skills link uses the shared sticky header offset and active section tracking.
+
+## Contact
+
+[Contact](index.html#contact) provides five direct links for email, phone, WhatsApp, LinkedIn, and GitHub. The phone number is isolated left-to-right and the external websites open in a new tab. On narrow screens, the links appear above the decorative SVG. From `64rem`, the introduction and illustration sit alongside the five cards. The SVG shows particles moving along communication paths and shares its pause state with the About control. The illustration remains visible with reduced motion or JavaScript disabled.
 
 ## Library Management API case study
 
