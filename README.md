@@ -9,11 +9,11 @@ Mark Sameeh is a Back-End .NET Developer and Information Technology graduate (Ju
 
 ## Local preview
 
-Open `index.html` for the portfolio, a page under `projects/` for a case study, or `credits.html` for artwork credits. Use port `5500` for a new local preview. The site uses HTML, CSS, vanilla JavaScript, and SVG and requires no package installation or build step.
+Serve the repository root with a local static preview at `http://127.0.0.1:5500`. Open the homepage, a page under `projects/`, or `credits.html` for the artwork credits. Use a preview that supports byte ranges for video seeking. The site uses HTML, CSS, vanilla JavaScript, and SVG with no package installation or build step. Keep test output and browser profiles in the ignored `.hero-final-review/` directory or outside the repository.
 
 ## Project status
 
-Phases 1 through 9 are complete, including the Phase 7.1 Hero and About Me enhancement. The sticky navbar links to Home, About, Projects, Skills, and Contact, with a GitHub shortcut, Download CV, and an accessible mobile menu. The navigation and CV placeholders have been removed. Phase 10 is Final Review & Optimization.
+Phases 1 through 10 are complete, including the Phase 7.1 Hero and About Me enhancement. The sticky navbar links to Home, About, Projects, Skills, and Contact, with a GitHub shortcut, Download CV, and a keyboard-accessible mobile menu. On mobile the enhanced menu starts collapsed, and the full navigation remains available without JavaScript. Phase 11 is GitHub Pages Deployment, pending manual approval.
 
 The hero uses the approved, unchanged `assets/images/profile/mark-profile.png` with two cyan rings. C#, SQL Server, and Redis sit on the left, and ASP.NET Core, EF Core, and Docker sit on the right. Once the decoded portrait's stage is in view, the entrance reveals the rings at 0–500 ms, slides the portrait up from the Hero divider at 300–1800 ms, and staggers the badges at 700–2100 ms. The portrait stays still at the divider as the badges float gently. The composition is visible with reduced motion or JavaScript disabled. The hero stacks below `64rem`.
 
@@ -29,13 +29,13 @@ Selected Work shows those four projects with local 4:3 WebP covers from the supp
 
 The Library card's cover, title, and Explore Project action open its [case study](projects/library-management.html). The same action opens the [Eatopia](projects/eatopia.html), [E-Commerce](projects/ecommerce.html), and [Gym Management System](projects/gym.html) case studies from their cards.
 
-The Library and E-Commerce covers show illustrated Swagger screens. The Library cover uses an illustrative hostname, shows an “Admin” group, and labels borrowing returns `PUT`. The [deployed Swagger specification](https://library-management-api.runasp.net/swagger/v1/swagger.json) groups user administration under Users and lists `POST` for borrowing returns. The Gym cover shows sample dashboard counts.
+The Library and E-Commerce covers show illustrated Swagger screens. The Library cover uses an illustrative hostname, shows an “Admin” group, and labels borrowing returns `PUT`. The [deployed Swagger specification](https://library-management-api.runasp.net/swagger/v1/swagger.json) groups user administration under Users and lists `POST` for borrowing returns. The E-Commerce artwork says “Clean Architecture.” Its case study documents the actual project references and patterns. The Gym cover shows sample dashboard counts.
 
 Publication clearance for the third-party marks embedded in the supplied covers is unverified. Review the applicable [Docker](https://www.docker.com/legal/trademark-guidelines/), [Microsoft](https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks), [Redis](https://redis.io/legal/redis-trademark-policy/), [Stripe](https://stripe.com/legal/marks), and [Swagger](https://swagger.io/license/) terms before publishing the artwork.
 
 ## Technical Skills
 
-[Technical Skills](index.html#skills) follows Selected Work. It groups skills into Backend Development, Databases & Caching, Architecture & Patterns, Security & Authentication, DevOps & Deployment, and Development Tools. Each card uses an inline icon and informational technology tags separated from the heading by a divider. The grid uses one column on mobile and two from `48rem`, with equal card heights within each row. The Skills link uses the shared sticky header offset and active section tracking.
+[Technical Skills](index.html#skills) follows Selected Work. One panel groups skills into six rows for Backend Development, Databases & Caching, Architecture & Patterns, Security & Authentication, DevOps & Deployment, and Development Tools. Category icons and headings sit above the tags on narrow screens and alongside them from `48rem`. The Skills link uses the shared sticky header offset and active section tracking.
 
 ## Contact
 
@@ -85,4 +85,10 @@ The local maintenance session recorded database migration, MVC startup, and a Re
 
 The case study embeds the unchanged Gym demo at `assets/videos/gym/gym-demo-public.mp4`. The native player preserves the full 2:44.80 recording at 1920 × 1080, including its original audio track. The recording and the original Admins and Sessions screenshots show fictional test data. Sign-in password values are masked in the recording.
 
-The site is intended for GitHub Pages. See [AGENTS.md](AGENTS.md) for development conventions and the remaining roadmap.
+## Production readiness
+
+The intended GitHub Pages origin is `https://mark26504.github.io/`. The repository root contains the homepage, `.nojekyll`, `robots.txt`, and `sitemap.xml`. Canonical and social-sharing URLs use the intended origin. Page navigation, media, favicon references, and the CV use document-relative paths. Case study videos defer below-fold loading in browsers that support it and retain native controls and metadata preloading.
+
+Phase 10 verified the six HTML pages in Chrome at widths from 320 to 1920 px, checked local links and assets, and confirmed that the approved PDF, portrait, screenshots, and videos were preserved. At 393 px, the Credits page can reflow when the web font loads. The two LinkedIn URLs returned a bot-block response. Third-party cover artwork clearance and public-host validation remain open. The videos have no caption tracks. Media privacy review sampled frames and inspected the public screenshots.
+
+See [AGENTS.md](AGENTS.md) for development conventions and the remaining roadmap.

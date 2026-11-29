@@ -16,6 +16,7 @@ function setMenuOpen(isOpen) {
 
 function syncNavigation() {
   menuToggle.hidden = desktopNavigation.matches;
+  menuToggle.removeAttribute("data-nav-pending");
   setMenuOpen(false);
 }
 

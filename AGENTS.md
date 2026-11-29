@@ -44,6 +44,7 @@ Use the shared `.container` for the navbar and portfolio content. The inner cont
 | `assets/videos/` | Approved public video cuts used by case studies |
 | `assets/icons/` | Local SVGs and [bundled MIT license texts](assets/icons/credits.txt) |
 | `assets/documents/` | Approved public documents, including the downloadable CV |
+| `.nojekyll`, `robots.txt`, `sitemap.xml` | Static Pages publishing marker and crawler discovery files |
 
 Keep a `.gitkeep` in each empty asset directory so Git tracks it. Remove it when the directory contains a tracked asset.
 
@@ -65,7 +66,7 @@ Keep a `.gitkeep` in each empty asset directory so Git tracks it. Remove it when
 - Keep About at `#about` below Core Technologies. Top-align the biography and original Conceptual Backend Stack side by side from `64rem`. Keep the original SVG, deployment labels, motion timing, and pause/resume button together. Place full-width education and the other personal details in one panel below the divider, alongside the existing highlights from `64rem`. Use four highlight cards in one row from `80rem`. Keep the 36-endpoint figure scoped to the Library Management API.
 - Use the official education details. Bachelor's Degree in Computers and Information Technology, specialization in Information Technology, Faculty of Computers and Information Technology at The Egyptian E-Learning University (EELU), graduated July 2026.
 - Keep Selected Work at `#projects` below About. Use native horizontal scrolling and scroll snapping, with one complete card on mobile, two from `48rem`, and three from `64rem`. Previous and next move by one card. Keep pagination in sync with the reachable positions. Leave the track usable without JavaScript and respect reduced motion.
-- Keep Technical Skills at `#skills` after Selected Work. Group verified skills into Backend Development, Databases & Caching, Architecture & Patterns, Security & Authentication, DevOps & Deployment, and Development Tools. Use inline category icons and informational technology tags with a divider below each category heading. Use one column by default and two from `48rem`. Let each row size to its content.
+- Keep Technical Skills at `#skills` after Selected Work. Group verified skills into Backend Development, Databases & Caching, Architecture & Patterns, Security & Authentication, DevOps & Deployment, and Development Tools. Use one panel with six content-sized rows, inline category icons, informational technology tags, and dividers between rows. Place labels above the tags by default and alongside them from `48rem`.
 - Keep Contact at `#contact` after Technical Skills. Use five direct links for Email, Phone, WhatsApp, LinkedIn, and GitHub. Isolate the displayed phone number left-to-right. Place cards before the decorative SVG on narrow screens, and place the intro and illustration alongside the cards from `64rem`. Keep the cards keyboard accessible and the illustration visible with motion off.
 - Keep the homepage footer compact with a top divider, the MS. logo, copyright, Back to top, and Credits & Licenses. Use 2026 as the static copyright fallback and update it to the current year in JavaScript. Link Back to top to `#home` and keep smooth scrolling inside the motion preference query.
 - Store project covers in `assets/images/projects/` as local 4:3 artwork with descriptive alt text and intrinsic dimensions. Verify claims and clearance for any embedded marks before publishing artwork. Use approved screenshots in case studies.
@@ -78,12 +79,18 @@ Keep a `.gitkeep` in each empty asset directory so Git tracks it. Remove it when
 - Use `.case-main` and `.case-hero` for case study pages. The hero sets the entire top inset in `css/projects.css`, about 24–32px on mobile and 32–48px on desktop. Keep the stack below `64rem` and top-align the copy and cover when side by side.
 - Keep screenshots and technical diagrams in the corresponding directory under `assets/images/projects/`. Reuse the homepage cover file. Preserve screenshot text and proportions, publish sanitized copies, and document redactions and asset sources. Use descriptive alt text, explicit dimensions, visible captions, and linked figures that open the media directly if JavaScript is disabled.
 - Crop only blank space from Solution Explorer captures. Retain the complete header, toolbar, solution and project names, and a small bottom margin. Keep the native image proportions and update the HTML dimensions to match the cropped file.
-- Publish full-length demo exports with sensitive details permanently masked in the video. Preserve the source timing, crop, and audio. Keep originals excluded from Git and link public exports through the native video player with controls, `preload="metadata"`, and no autoplay.
+- Publish full-length demo exports with sensitive details permanently masked in the video. Preserve the source timing, crop, and audio. Keep private originals excluded from Git. Use native video controls, `loading="lazy"` for below-the-fold players, `preload="metadata"`, and no autoplay.
 - Verify implementation claims against project files, models, migrations, and deployment configuration. For the Library API, the `net10.0` solution contains seven projects and 36 v1 OpenAPI operations excluding two health probes. Distinguish compile-time references from runtime calls, local Docker from public IIS, and Postman checks from deployment verification and regression testing.
 - Eatopia targets `net8.0`. Count its v1 operations by HTTP method and route template, excluding unversioned aliases and the SignalR hub. Keep team contributions collaborative. Show database diagrams with migration-backed constraints distinguished from EF model mappings. Keep private source recordings and raw SQL Server reference images out of published assets.
 - The E-Commerce solution contains eight projects, 16 REST endpoints, and two SQL Server databases. The API targets .NET 8 and the MVC dashboard targets .NET 9. Use the direct project references, actual project spellings, and migration-defined keys in diagrams. Keep the supplied manual Postman and Redis evidence distinct from source-verified PaymentIntent behavior and the historical dependency maintenance audit.
 - The Gym MVC solution has three .NET 9 projects, two administrative roles, and one SQL Server database with seven gym tables, seven Identity tables, and EF migration history. Health fields share the Members table. The page uses five supplied screenshots and three SVG diagrams under `assets/images/projects/gym/`. Distinguish the earlier UI evidence from the supplied Release build, local startup, and dependency audit. Use the full approved Gym demo unchanged. The recording uses fictional test data and the sign-in screens mask password values.
 - Use an existing local preview if available. Prefer port `5500` when starting a new preview.
+
+## Production review
+
+- `https://mark26504.github.io/` is the intended production origin. Use absolute production URLs for canonicals, sharing metadata, and sitemap entries. Keep navigation, favicon references, and downloads document-relative. Update the sitemap when an indexable page moves or is added.
+- Publish the repository root as buildless static files in the deployment phase. Keep `.hero-final-review/`, browser profiles, media inspection files, and the private Eatopia recording outside the published files.
+- Keep the initial mobile navigation collapsed when scripts run. Leave the full navigation usable when scripting is disabled or the main script fails to load.
 
 ## Development roadmap
 
@@ -97,9 +104,7 @@ Keep a `.gitkeep` in each empty asset directory so Git tracks it. Remove it when
    - Phase 7.1 Hero and About Me enhancement — complete
 8. Contact Section — complete
 9. Footer & CV Integration — complete
-10. Final Review & Optimization — next
-11. Responsive Design
-12. Accessibility, Performance and SEO
-13. GitHub Pages Deployment
+10. Final Review & Production Optimization — complete
+11. GitHub Pages Deployment — pending manual approval
 
 GitHub Activity remains pending.
