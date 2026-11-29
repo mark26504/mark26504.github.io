@@ -43,7 +43,7 @@ Use the shared `.container` for the navbar and portfolio content. The inner cont
 | `assets/images/` | Images used by the portfolio |
 | `assets/videos/` | Approved public video cuts used by case studies |
 | `assets/icons/` | Local SVGs and [bundled MIT license texts](assets/icons/credits.txt) |
-| `assets/cv/` | Approved public CV files |
+| `assets/documents/` | Approved public documents, including the downloadable CV |
 
 Keep a `.gitkeep` in each empty asset directory so Git tracks it. Remove it when the directory contains a tracked asset.
 
@@ -53,19 +53,21 @@ Keep a `.gitkeep` in each empty asset directory so Git tracks it. Remove it when
 - Reuse design tokens and shared layout styles. Keep selectors simple and use the responsive styles for breakpoint overrides.
 - Keep the mobile navigation breakpoint in `js/main.js` aligned with the `48rem` rule in `css/responsive.css`. The hero switches to two columns at `64rem`.
 - Use native elements for landmarks, links, and controls. Maintain a logical heading order and keyboard tab order. Keep the skip link and visible focus indicators.
-- Keep navigation destinations and calls to action visibly pending until their content is ready. Replace the placeholders with working links when the corresponding sections or approved CV are available.
+- Keep navigation limited to the five homepage section links, the GitHub shortcut, and Download CV. Use a native relative download link in the navbar, including the mobile menu, and the Hero.
+- Replace the CV with the approved PDF at `assets/documents/Mark_Sameeh_CV.pdf`, preserving its original bytes and filename.
 - Put enabled section links in page order and give each a matching section ID. Active navigation follows those links as their sections reach the sticky header.
 - Give meaningful images and diagrams accessible text. Keep text readable at narrow widths and when zoomed. Use text or another cue alongside color for status and meaning.
 - Use `prefers-reduced-motion` when adding motion. Keep the base experience static and functional, and opt into nonessential animation when the visitor allows it.
 - Start one hero entrance per page load after the portrait decodes and its stage is in view. Reveal the rings at 0–500 ms, slide the portrait up from the existing Hero divider at 300–1800 ms, and stagger the badges from 700–2100 ms. The portrait stays still after the entrance. Reduced motion and the no-JavaScript fallback keep the composition visible.
 - Keep particle paths aligned with their SVG connectors. The About and Contact motion controls share a pause state for the backend particles and glow, availability pulse, badge float, and Contact particles. Pause each effect when its element leaves the viewport, and pause all continuous effects while the document is hidden or reduced motion is enabled.
 - Keep the Core Technologies grid at two columns on narrow screens, four from `48rem`, and eight from `80rem`. Keep the SVGs local and cite each source and license in [Credits & Licenses](credits.html). Use licensed category symbols where brand artwork lacks verified permission. Preserve the full accessible names for shortened labels.
-- Use a generic cache symbol and the plain Redis label in Core Technologies. Keep the Redis artwork, attribution, and trademark notice on the credits page. Keep the temporary Credits & Licenses link below Core Technologies until Phase 9. Add a small Credits & Licenses link to the footer in that phase and remove the temporary link.
+- Use a generic cache symbol and the plain Redis label in Core Technologies. Keep the Redis artwork, attribution, and trademark notice on the credits page, linked from the footer.
 - Keep About at `#about` below Core Technologies. Top-align the biography and original Conceptual Backend Stack side by side from `64rem`. Keep the original SVG, deployment labels, motion timing, and pause/resume button together. Place full-width education and the other personal details in one panel below the divider, alongside the existing highlights from `64rem`. Use four highlight cards in one row from `80rem`. Keep the 36-endpoint figure scoped to the Library Management API.
 - Use the official education details. Bachelor's Degree in Computers and Information Technology, specialization in Information Technology, Faculty of Computers and Information Technology at The Egyptian E-Learning University (EELU), graduated July 2026.
 - Keep Selected Work at `#projects` below About. Use native horizontal scrolling and scroll snapping, with one complete card on mobile, two from `48rem`, and three from `64rem`. Previous and next move by one card. Keep pagination in sync with the reachable positions. Leave the track usable without JavaScript and respect reduced motion.
 - Keep Technical Skills at `#skills` after Selected Work. Group verified skills into Backend Development, Databases & Caching, Architecture & Patterns, Security & Authentication, DevOps & Deployment, and Development Tools. Use inline category icons and informational technology tags with a divider below each category heading. Use one column by default and two from `48rem`. Let each row size to its content.
 - Keep Contact at `#contact` after Technical Skills. Use five direct links for Email, Phone, WhatsApp, LinkedIn, and GitHub. Isolate the displayed phone number left-to-right. Place cards before the decorative SVG on narrow screens, and place the intro and illustration alongside the cards from `64rem`. Keep the cards keyboard accessible and the illustration visible with motion off.
+- Keep the homepage footer compact with a top divider, the MS. logo, copyright, Back to top, and Credits & Licenses. Use 2026 as the static copyright fallback and update it to the current year in JavaScript. Link Back to top to `#home` and keep smooth scrolling inside the motion preference query.
 - Store project covers in `assets/images/projects/` as local 4:3 artwork with descriptive alt text and intrinsic dimensions. Verify claims and clearance for any embedded marks before publishing artwork. Use approved screenshots in case studies.
 - The Library Management API cover, title, and Explore Project link open `projects/library-management.html`. The Explore Project actions for Eatopia, E-Commerce, and Gym open `projects/eatopia.html`, `projects/ecommerce.html`, and `projects/gym.html`. Keep repository and Swagger links independently accessible.
 
@@ -94,8 +96,8 @@ Keep a `.gitkeep` in each empty asset directory so Git tracks it. Remove it when
 7. Technical Skills — complete
    - Phase 7.1 Hero and About Me enhancement — complete
 8. Contact Section — complete
-9. Footer & CV Integration — next
-10. Education and Certifications
+9. Footer & CV Integration — complete
+10. Final Review & Optimization — next
 11. Responsive Design
 12. Accessibility, Performance and SEO
 13. GitHub Pages Deployment

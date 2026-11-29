@@ -49,6 +49,8 @@ document.addEventListener("keydown", (event) => {
 desktopNavigation.addEventListener("change", syncNavigation);
 syncNavigation();
 
+document.getElementById("copyright-year").textContent = String(new Date().getFullYear());
+
 const sectionLinks = Array.from(primaryNavigation.querySelectorAll('.nav-list a[href^="#"]'), (link) => ({
   link,
   section: document.getElementById(link.hash.slice(1)),

@@ -13,13 +13,13 @@ Open `index.html` for the portfolio, a page under `projects/` for a case study, 
 
 ## Project status
 
-Phases 1 through 8 are complete, including the Phase 7.1 Hero and About Me enhancement. The sticky navbar links to Home, About, Projects, Skills, and Contact, with a GitHub shortcut and an accessible mobile menu. Phase 9 is Footer & CV Integration.
+Phases 1 through 9 are complete, including the Phase 7.1 Hero and About Me enhancement. The sticky navbar links to Home, About, Projects, Skills, and Contact, with a GitHub shortcut, Download CV, and an accessible mobile menu. The navigation and CV placeholders have been removed. Phase 10 is Final Review & Optimization.
 
 The hero uses the approved, unchanged `assets/images/profile/mark-profile.png` with two cyan rings. C#, SQL Server, and Redis sit on the left, and ASP.NET Core, EF Core, and Docker sit on the right. Once the decoded portrait's stage is in view, the entrance reveals the rings at 0–500 ms, slides the portrait up from the Hero divider at 300–1800 ms, and staggers the badges at 700–2100 ms. The portrait stays still at the divider as the badges float gently. The composition is visible with reduced motion or JavaScript disabled. The hero stacks below `64rem`.
 
 The technology grid uses eight local SVGs. It includes the Devicon C# mark, the .NET and EF Core project logos, GitHub’s Actions navigation icon, and licensed Primer symbols for ASP.NET Core, SQL Server, Redis, and Docker. See [Credits & Licenses](credits.html) for individual sources, licenses, and trademark notices.
 
-The Redis artwork and notice appear on the credits page, linked below the grid. Add a small Credits & Licenses link to the footer in Phase 9 and remove the temporary link.
+The Redis artwork and notice appear on the credits page, linked from the footer.
 
 About Me places the biography alongside the relocated original Conceptual Backend Stack from `64rem`. The original SVG, runtime particles, deployment illustration, and pause/resume control move together. The continuous effects pause offscreen and in hidden tabs. The diagram stays readable with reduced motion or JavaScript disabled.
 
@@ -40,6 +40,12 @@ Publication clearance for the third-party marks embedded in the supplied covers 
 ## Contact
 
 [Contact](index.html#contact) provides five direct links for email, phone, WhatsApp, LinkedIn, and GitHub. The phone number is isolated left-to-right and the external websites open in a new tab. On narrow screens, the links appear above the decorative SVG. From `64rem`, the introduction and illustration sit alongside the five cards. The SVG shows particles moving along communication paths and shares its pause state with the About control. The illustration remains visible with reduced motion or JavaScript disabled.
+
+## Footer and CV
+
+The homepage footer uses the shared container with a top divider, the MS. logo, a copyright year that updates in JavaScript with a 2026 fallback, and links to Home and Credits & Licenses. Back to top respects reduced motion and the sticky header.
+
+Download CV in the desktop navbar, mobile menu, and Hero saves `Mark_Sameeh_CV.pdf` using a relative link and the native HTML `download` attribute. To update it, replace `assets/documents/Mark_Sameeh_CV.pdf` with the approved PDF under the same filename, then verify the download from both controls.
 
 ## Library Management API case study
 

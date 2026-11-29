@@ -9,9 +9,9 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap">
-    <link rel="stylesheet" href="./css/style.css?v=contact-2">
-    <link rel="stylesheet" href="./css/responsive.css?v=contact">
-    <script src="./js/main.js?v=contact" defer></script>
+    <link rel="stylesheet" href="./css/style.css?v=footer">
+    <link rel="stylesheet" href="./css/responsive.css?v=footer">
+    <script src="./js/main.js?v=footer" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -34,7 +34,6 @@
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#contact">Contact</a></li>
               </ul>
-              <p class="nav-status" id="nav-status">More soon</p>
             </div>
             <div class="nav-actions">
               <a class="nav-github" href="https://github.com/mark26504" aria-label="GitHub">
@@ -42,13 +41,12 @@
                   <use href="#github-mark" />
                 </svg>
               </a>
-              <button class="button button-secondary nav-cv" type="button" aria-label="Download CV, coming soon" disabled>
+              <a class="button button-secondary nav-cv" href="./assets/documents/Mark_Sameeh_CV.pdf" download="Mark_Sameeh_CV.pdf">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <path d="M12 3v12m-4-4 4 4 4-4m-12 6v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3" />
                 </svg>
-                CV
-                <span class="nav-cv-status">Soon</span>
-              </button>
+                Download CV
+              </a>
             </div>
           </nav>
         </div>
@@ -71,9 +69,13 @@
                 <path d="M6 18 18 6M8 6h10v10" />
               </svg>
             </a>
-            <button class="button button-secondary" type="button" aria-describedby="action-status" disabled>Download CV</button>
+            <a class="button button-secondary" href="./assets/documents/Mark_Sameeh_CV.pdf" download="Mark_Sameeh_CV.pdf">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 3v12m-4-4 4 4 4-4m-12 6v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3" />
+              </svg>
+              Download CV
+            </a>
           </div>
-          <p class="action-status" id="action-status">CV coming soon</p>
 
           <ul class="social-links" aria-label="Social profiles">
             <li>
@@ -180,9 +182,6 @@
             <span class="technology-label">GitHub Actions</span>
           </li>
         </ul>
-        <p class="technology-credits">
-          <a href="./credits.html">Credits &amp; Licenses</a>
-        </p>
       </section>
       <section class="about" id="about" aria-labelledby="about-title" tabindex="-1">
         <div class="about-copy">
@@ -715,5 +714,23 @@
         </div>
       </section>
     </main>
+
+    <footer class="site-footer container">
+      <div class="footer-inner">
+        <div class="footer-identity">
+          <a class="brand" href="#home" aria-label="Mark Sameeh, home">MS.</a>
+          <p>© <span id="copyright-year">2026</span> Mark Sameeh. All rights reserved.</p>
+        </div>
+        <nav class="footer-links" aria-label="Footer">
+          <a href="#home">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 19V5m-6 6 6-6 6 6" />
+            </svg>
+            Back to top
+          </a>
+          <a href="./credits.html">Credits &amp; Licenses</a>
+        </nav>
+      </div>
+    </footer>
   </body>
 </html>
